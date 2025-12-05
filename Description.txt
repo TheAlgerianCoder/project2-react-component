@@ -1,0 +1,15 @@
+Project 2 — React Component
+
+Goal: Show React basics
+
+Features:
+
+Professional Product Card / Login Page / Navbar
+
+Interactive buttons, state management (useState)
+
+Clean CSS styling
+
+Works standalone in browser using JS/HTML/CSS (no npm needed)
+
+Purpose: Demonstrates React understanding and clean UI skills
